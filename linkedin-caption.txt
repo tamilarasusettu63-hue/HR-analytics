@@ -1,0 +1,15 @@
+Created an HR Analytics Dashboard as a data analytics portfolio project.
+
+I analysed a fictional workforce dataset to explore employee attrition patterns across departments, overtime, satisfaction and tenure.
+
+The project demonstrates:
+• Descriptive analytics — measuring attrition rates
+• Diagnostic analytics — comparing group-level patterns
+• Predictive analytics — identifying what additional validated data and governance would be needed
+• Prescriptive analytics — proposing retention experiments and ways to measure outcomes
+
+Important: this is synthetic practice data. The analysis is for aggregate learning and does not score individual employees or make hiring, promotion or termination recommendations.
+
+Built with Python, pandas and Matplotlib.
+
+#HRAnalytics #DataAnalytics #Python #PeopleAnalytics #DataVisualization
